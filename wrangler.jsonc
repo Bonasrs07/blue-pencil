@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "blue-pencil",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-17",
+  // On your computer there is no model and no database, so the page plays the recorded runs.
+  "env": {
+    "production": {
+      "ai": { "binding": "AI" },
+      // A run costs about 40 neurons. 40 runs use around 1,600 of the 10,000 that are free each day.
+      "vars": { "RUNS_PER_DAY": 40 },
+      "d1_databases": [{ "binding": "DB", "database_name": "blue-pencil", "database_id": "set-on-first-deploy", "migrations_dir": "migrations" }]
+    }
+  }
+}

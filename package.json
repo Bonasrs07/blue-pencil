@@ -1,0 +1,41 @@
+{
+  "name": "blue-pencil",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo: AI agents that write, review and rewrite until the text passes",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --mode api",
+    "preview": "wrangler pages dev --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:browser": "playwright test",
+    "eval": "vite-node evals/run.ts",
+    "deploy": "npm run build && wrangler d1 migrations apply blue-pencil --remote --env production && wrangler pages deploy --branch main"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^6.0.2",
+    "@fontsource/courier-prime": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-node": "^6.0.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}
