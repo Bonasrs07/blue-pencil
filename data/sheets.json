@@ -1,0 +1,65 @@
+[
+  {
+    "id": "lantern",
+    "name": "Harrow 300 lantern",
+    "kind": "lantern",
+    "lines": [
+      "folding camp lantern, LED",
+      "brightness 300 lumens on high, 40 lumens on low",
+      "battery 18 h on low, 5 h on high, charges by USB-C",
+      "weight 240 g",
+      "folds flat to 4 cm",
+      "hook on top, magnet in the base",
+      "splash resistant only, do not use in heavy rain",
+      "colours: moss, sand"
+    ],
+    "must": 6
+  },
+  {
+    "id": "drybag",
+    "name": "Tidebag 20 dry bag",
+    "kind": "dry bag",
+    "lines": [
+      "roll-top dry bag, 20 litres",
+      "420D nylon, welded seams",
+      "roll the top 3 times to seal it",
+      "floats when sealed with some air inside",
+      "removable shoulder strap",
+      "weight 310 g",
+      "keeps out rain and spray, not made to be held under water",
+      "hand wash, hang to dry"
+    ],
+    "must": 6
+  },
+  {
+    "id": "kettle",
+    "name": "Ember Nook kettle",
+    "kind": "kettle",
+    "lines": [
+      "camp kettle, 0.9 litres, stainless steel",
+      "boils a full kettle in about 6 minutes on a gas stove",
+      "folding handle with silicone grip",
+      "works on gas, wood fire and electric rings",
+      "does not work on induction",
+      "weight 290 g",
+      "lid is hinged to the body"
+    ],
+    "must": 4
+  },
+  {
+    "id": "blanket",
+    "name": "Low Field blanket",
+    "kind": "blanket",
+    "lines": [
+      "picnic and camp blanket, 130 x 180 cm",
+      "70% recycled wool, 30% polyester",
+      "woven in Portugal",
+      "weight 1.4 kg",
+      "dry clean only",
+      "sheds a little in the first weeks",
+      "comes with a carry strap (synthetic, not leather)",
+      "two patterns: rust and grey, green and cream"
+    ],
+    "must": 4
+  }
+]

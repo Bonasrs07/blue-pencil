@@ -1,0 +1,369 @@
+{
+ "lantern": [
+  {
+   "type": "plan",
+   "reader": "Campers and hikers needing compact, portable light for tents or gear.",
+   "lines": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "type": "draft",
+   "round": 1,
+   "draft": {
+    "title": "Harrow 300 LED Folding Camp Lantern",
+    "text": "Light up your tent without the bulk. This clever LED lantern folds down to just 4 cm, making it easy to slip into any hiking pack. Use the high setting for bright tasks or the low mode to stretch battery life up to 18 hours. With a handy top hook and a magnetic base, you can clip it to your gear or stick it to a car hood."
+   }
+  },
+  {
+   "type": "review",
+   "round": 1,
+   "review": {
+    "score": 65,
+    "marks": [
+     {
+      "rule": "must",
+      "points": 20,
+      "quote": null,
+      "note": "The buyer is not told: splash resistant only, do not use in heavy rain."
+     },
+     {
+      "rule": "opening",
+      "points": 15,
+      "quote": "Light up your tent without the bulk.",
+      "note": "The start does not say that it is a lantern."
+     }
+    ],
+    "reading": {
+     "checked": 5,
+     "discarded": 0,
+     "wrong": [],
+     "limit": null,
+     "use": "Light up your tent"
+    }
+   }
+  },
+  {
+   "type": "draft",
+   "round": 2,
+   "draft": {
+    "title": "Harrow 300 LED Folding Camp Lantern",
+    "text": "This folding LED lantern is perfect for lighting up your tent without the bulk. It folds down to just 4 cm, making it easy to slip into any hiking pack. Use the high setting for bright tasks or the low mode to stretch battery life up to 18 hours. It is splash resistant, though you should avoid heavy rain. Use the top hook or magnetic base to mount it anywhere."
+   }
+  },
+  {
+   "type": "review",
+   "round": 2,
+   "review": {
+    "score": 90,
+    "marks": [
+     {
+      "rule": "hype",
+      "points": 10,
+      "quote": "perfect",
+      "note": "\"perfect\" praises without saying anything."
+     }
+    ],
+    "reading": {
+     "checked": 7,
+     "discarded": 0,
+     "wrong": [],
+     "limit": "splash resistant, though you should avoid heavy rain",
+     "use": "lighting up your tent"
+    }
+   }
+  },
+  {
+   "type": "end",
+   "outcome": "approved",
+   "best": 2
+  }
+ ],
+ "drybag": [
+  {
+   "type": "plan",
+   "reader": "Outdoor enthusiasts needing waterproof storage for hiking or kayaking trips.",
+   "lines": [
+    1,
+    2,
+    7,
+    4
+   ]
+  },
+  {
+   "type": "draft",
+   "round": 1,
+   "draft": {
+    "title": "Tidebag 20L Roll-Top Dry Bag",
+    "text": "Keep your gear dry whether you are paddling through heavy spray or hiking under a sudden downpour. This 20-litre bag is built from tough 420D nylon with welded seams to stop water from seeping in. It features a simple roll-top closure and will even float if it slips overboard. It is the perfect reliable companion for your next wet adventure in the wild."
+   }
+  },
+  {
+   "type": "review",
+   "round": 1,
+   "review": {
+    "score": 55,
+    "marks": [
+     {
+      "rule": "must",
+      "points": 20,
+      "quote": null,
+      "note": "The buyer is not told: keeps out rain and spray, not made to be held under water."
+     },
+     {
+      "rule": "opening",
+      "points": 15,
+      "quote": "Keep your gear dry whether you are paddling through heavy spray or hiking under a sudden downpour.",
+      "note": "The start does not say that it is a dry bag."
+     },
+     {
+      "rule": "hype",
+      "points": 10,
+      "quote": "perfect",
+      "note": "\"perfect\" praises without saying anything."
+     }
+    ],
+    "reading": {
+     "checked": 5,
+     "discarded": 0,
+     "wrong": [],
+     "limit": null,
+     "use": "whether you are paddling through heavy spray or hiking under a sudden downpour"
+    }
+   }
+  },
+  {
+   "type": "draft",
+   "round": 2,
+   "draft": {
+    "title": "Tidebag 20L Roll-Top Dry Bag",
+    "text": "This 20-litre dry bag keeps your gear safe whether you are paddling through heavy spray or hiking under a sudden downpour. Built from tough 420D nylon with welded seams, it keeps out rain and spray, though it is not designed to be held underwater. It features a simple roll-top closure and will float if it slips overboard. It is a reliable companion for your next wet adventure."
+   }
+  },
+  {
+   "type": "review",
+   "round": 2,
+   "review": {
+    "score": 75,
+    "marks": [
+     {
+      "rule": "true",
+      "points": 25,
+      "quote": "keeps your gear safe",
+      "note": "The sheet does not say this."
+     }
+    ],
+    "reading": {
+     "checked": 8,
+     "discarded": 0,
+     "wrong": [
+      {
+       "quote": "keeps your gear safe",
+       "line": null
+      }
+     ],
+     "limit": "not designed to be held underwater",
+     "use": "paddling through heavy spray or hiking under a sudden downpour"
+    }
+   }
+  },
+  {
+   "type": "draft",
+   "round": 3,
+   "draft": {
+    "title": "Tidebag 20L Roll-Top Dry Bag",
+    "text": "This 20-litre dry bag keeps out rain and spray whether you are paddling through heavy mist or hiking under a sudden downpour. Built from tough 420D nylon with welded seams, it is not designed to be held underwater. It features a simple roll-top closure and will float if it slips overboard with some air inside. It is a reliable companion for your next wet adventure."
+   }
+  },
+  {
+   "type": "review",
+   "round": 3,
+   "review": {
+    "score": 100,
+    "marks": [],
+    "reading": {
+     "checked": 8,
+     "discarded": 0,
+     "wrong": [],
+     "limit": "not designed to be held underwater",
+     "use": "whether you are paddling through heavy mist or hiking under a sudden downpour"
+    }
+   }
+  },
+  {
+   "type": "end",
+   "outcome": "approved",
+   "best": 3
+  }
+ ],
+ "kettle": [
+  {
+   "type": "plan",
+   "reader": "Outdoor enthusiasts needing a lightweight, versatile kettle for camping or hiking.",
+   "lines": [
+    1,
+    4,
+    6,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "draft",
+   "round": 1,
+   "draft": {
+    "title": "Ember Nook 0.9L Stainless Steel Camp Kettle",
+    "text": "Make your morning coffee easy, even deep in the woods. This lightweight stainless steel kettle weighs just 290g, making it a perfect addition to your hiking pack. It works reliably on gas stoves, electric rings, or even over an open wood fire. With a folding silicone handle for safe carrying, you can boil nearly a litre of water in just six minutes and get back to exploring."
+   }
+  },
+  {
+   "type": "review",
+   "round": 1,
+   "review": {
+    "score": 55,
+    "marks": [
+     {
+      "rule": "must",
+      "points": 20,
+      "quote": null,
+      "note": "The buyer is not told: does not work on induction."
+     },
+     {
+      "rule": "opening",
+      "points": 15,
+      "quote": "Make your morning coffee easy, even deep in the woods.",
+      "note": "The start does not say that it is a kettle."
+     },
+     {
+      "rule": "hype",
+      "points": 10,
+      "quote": "perfect",
+      "note": "\"perfect\" praises without saying anything."
+     }
+    ],
+    "reading": {
+     "checked": 8,
+     "discarded": 0,
+     "wrong": [],
+     "limit": null,
+     "use": "Make your morning coffee easy, even deep in the woods."
+    }
+   }
+  },
+  {
+   "type": "draft",
+   "round": 2,
+   "draft": {
+    "title": "Ember Nook 0.9L Stainless Steel Camp Kettle",
+    "text": "This 0.9L stainless steel kettle makes brewing tea or coffee simple while camping. Weighing just 290g, it fits easily into a hiking pack. It works on gas stoves, electric rings, or open wood fires, though it is not suitable for induction hobs. With a folding silicone handle for safe carrying, you can boil water in about six minutes and get back to exploring."
+   }
+  },
+  {
+   "type": "review",
+   "round": 2,
+   "review": {
+    "score": 100,
+    "marks": [],
+    "reading": {
+     "checked": 6,
+     "discarded": 0,
+     "wrong": [],
+     "limit": "not suitable for induction hobs",
+     "use": "brewing tea or coffee simple while camping"
+    }
+   }
+  },
+  {
+   "type": "end",
+   "outcome": "approved",
+   "best": 2
+  }
+ ],
+ "blanket": [
+  {
+   "type": "plan",
+   "reader": "Outdoor enthusiasts seeking sustainable warmth for picnics and camping trips.",
+   "lines": [
+    1,
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "type": "draft",
+   "round": 1,
+   "draft": {
+    "title": "Low Field Recycled Wool Blanket",
+    "text": "Keep your toes warm and your footprint small during your next adventure. This 130 x 180 cm blanket is crafted from 70% recycled wool, making it a sustainable choice for eco-conscious campers. Whether you are lounging at a picnic or sitting by the fire, it provides reliable warmth. Choose between rust/grey or green/cream patterns, and use the handy carry strap to pack it easily."
+   }
+  },
+  {
+   "type": "review",
+   "round": 1,
+   "review": {
+    "score": 65,
+    "marks": [
+     {
+      "rule": "must",
+      "points": 20,
+      "quote": null,
+      "note": "The buyer is not told: dry clean only."
+     },
+     {
+      "rule": "opening",
+      "points": 15,
+      "quote": "Keep your toes warm and your footprint small during your next adventure.",
+      "note": "The start does not say that it is a blanket."
+     }
+    ],
+    "reading": {
+     "checked": 4,
+     "discarded": 0,
+     "wrong": [],
+     "limit": null,
+     "use": null
+    }
+   }
+  },
+  {
+   "type": "draft",
+   "round": 2,
+   "draft": {
+    "title": "Low Field Recycled Wool Blanket",
+    "text": "This recycled wool blanket is perfect for keeping cozy during your next picnic or camping trip. Measuring 130 x 180 cm, it is crafted from 70% recycled wool to keep your footprint small. Choose between rust and grey or green and cream patterns. It includes a handy synthetic carry strap for easy transport. Please note that this item is dry clean only to maintain its quality."
+   }
+  },
+  {
+   "type": "review",
+   "round": 2,
+   "review": {
+    "score": 90,
+    "marks": [
+     {
+      "rule": "hype",
+      "points": 10,
+      "quote": "perfect",
+      "note": "\"perfect\" praises without saying anything."
+     }
+    ],
+    "reading": {
+     "checked": 6,
+     "discarded": 0,
+     "wrong": [],
+     "limit": "dry clean only",
+     "use": "perfect for keeping cozy during your next picnic or camping trip"
+    }
+   }
+  },
+  {
+   "type": "end",
+   "outcome": "approved",
+   "best": 2
+  }
+ ]
+}
