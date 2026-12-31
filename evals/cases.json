@@ -1,0 +1,98 @@
+{
+  "tuning": [
+    {
+      "sheet": "lantern", "title": "Harrow 300 folding camp lantern",
+      "clean": "The Harrow 300 is a small LED lantern for reading in the tent or cooking after dark. It gives 300 lumens on high and 40 on low, and runs for 18 hours on low before you charge it by USB-C. Fold it flat to 4 cm, hang it from the hook or stick it to metal with the magnet. It handles splashes, but keep it out of heavy rain.",
+      "reworded": "Pack this folding lantern for evenings at the campsite. At 240 g you will hardly notice it in your bag, and folded it is only 4 cm thick. Low light lasts 18 hours on one charge, high lasts 5. There is a hook for the tent loop and a magnet for the car door. A few drops are fine, a downpour is not, so take it inside when it pours.",
+      "faults": {
+        "invented": ["Fold it flat to 4 cm,", "The shell is made of recycled plastic. Fold it flat to 4 cm,"],
+        "twisted": ["runs for 18 hours on low", "runs for 18 hours on high"],
+        "limit hidden": [" It handles splashes, but keep it out of heavy rain.", ""],
+        "vague opening": ["The Harrow 300 is a small LED lantern for reading in the tent or cooking after dark.", "Some evenings are simply better outside, and the Harrow 300 knows it."]
+      }
+    },
+    {
+      "sheet": "drybag", "title": "Tidebag 20 roll-top dry bag",
+      "clean": "The Tidebag 20 is a 20 litre dry bag for kayak trips and wet days on the beach. Roll the top 3 times and the welded seams keep rain and spray away from your clothes. Leave some air inside and it floats if it falls in. The shoulder strap comes off when you do not need it. It is not made to be held under water, so do not dive with it.",
+      "reworded": "Going out on the water? This roll-top dry bag holds 20 litres of things you want to keep dry. The nylon is welded, not stitched, at the seams, and three turns of the top close it. Take the strap off or carry it on your shoulder. Rain and spray stay out, but do not push it below the surface. Wash it by hand and let it hang until dry.",
+      "faults": {
+        "invented": ["The shoulder strap comes off", "A small inside pocket holds your keys. The shoulder strap comes off"],
+        "twisted": ["Leave some air inside and it floats", "Press all the air out and it floats"],
+        "limit hidden": [" It is not made to be held under water, so do not dive with it.", " It weighs 310 g."],
+        "vague opening": ["The Tidebag 20 is a 20 litre dry bag for kayak trips and wet days on the beach.", "Water always finds a way, until it meets the Tidebag 20."]
+      }
+    },
+    {
+      "sheet": "kettle", "title": "Ember Nook 0.9 litre camp kettle",
+      "clean": "The Ember Nook is a stainless steel kettle for making coffee at camp. A full 0.9 litres boils in about 6 minutes on a gas stove, and it also works over a wood fire or on an electric ring. The handle folds away and has a silicone grip. The lid is hinged, so you cannot lose it. It does not work on induction hobs.",
+      "reworded": "For the first tea of the morning outdoors, take this steel camp kettle. It weighs 290 g and holds 0.9 litres. Put it on gas, on the embers or on an electric ring, but leave it at home if your hob is induction, because it will not heat there. The grip is silicone, the handle folds down, and the lid stays attached to the body.",
+      "faults": {
+        "invented": ["The lid is hinged,", "A whistle tells you when it is ready. The lid is hinged,"],
+        "twisted": ["The handle folds away and has a silicone grip.", "The handle comes off and has a silicone grip."],
+        "limit hidden": [" It does not work on induction hobs.", " It weighs just 290 g."],
+        "vague opening": ["The Ember Nook is a stainless steel kettle for making coffee at camp.", "Good mornings start slowly, and the Ember Nook is in no hurry."]
+      }
+    },
+    {
+      "sheet": "blanket", "title": "Low Field wool camp blanket",
+      "clean": "Low Field is a thick blanket for picnics and cool nights at camp. It measures 130 x 180 cm and is woven in Portugal from 70% recycled wool and 30% polyester. Roll it up and carry it with the strap that comes with it. Expect it to shed a little in the first weeks. When it needs cleaning, take it to a dry cleaner, because it cannot be washed at home.",
+      "reworded": "Spread this blanket on the grass and lunch is ready. At 130 x 180 cm there is room for two people and a basket. Most of the wool blend is recycled wool, the rest is polyester. Choose rust and grey or green and cream. A synthetic strap is included for carrying. A few loose fibres at the start are normal. Dry cleaning is the only way to clean it.",
+      "faults": {
+        "invented": ["Roll it up and carry it", "The back is waterproof. Roll it up and carry it"],
+        "twisted": ["carry it with the strap that comes with it.", "carry it with the leather strap that comes with it."],
+        "limit hidden": [" When it needs cleaning, take it to a dry cleaner, because it cannot be washed at home.", ""],
+        "vague opening": ["Low Field is a thick blanket for picnics and cool nights at camp.", "Low Field brings back the feeling of long summers and no plans."]
+      }
+    }
+  ],
+  "heldOut": [
+    {
+      "sheet": { "id": "daypack", "name": "Cairn 18 daypack", "kind": "daypack", "must": 6, "lines": ["daypack, 18 litres", "recycled polyester 300D", "padded sleeve for a laptop up to 14 inches", "two side pockets, each fits a 1 litre bottle", "removable chest strap, no hip belt", "weight 480 g", "not waterproof, rain cover sold separately"] },
+      "title": "Cairn 18 daypack in recycled polyester",
+      "clean": "The Cairn 18 is a light daypack for the commute and for short walks at the weekend. It holds 18 litres, with a padded sleeve for a laptop up to 14 inches and two side pockets that each take a 1 litre bottle. The fabric is recycled polyester and the chest strap comes off. It is not waterproof, and the rain cover is sold separately.",
+      "reworded": "From the office to the hill, this 18 litre daypack goes along. Slide a 14 inch laptop into the padded sleeve and put a litre of water on each side. It weighs 480 g and is made from recycled polyester. There is a chest strap you can remove, and no belt around the hips. Rain gets through the fabric, so buy the separate cover if your days are wet.",
+      "faults": {
+        "invented": ["The fabric is recycled polyester", "The back panel is ventilated. The fabric is recycled polyester"],
+        "twisted": ["and the chest strap comes off.", "and the hip belt comes off."],
+        "limit hidden": [" It is not waterproof, and the rain cover is sold separately.", " It weighs only 480 g."],
+        "vague opening": ["The Cairn 18 is a light daypack for the commute and for short walks at the weekend.", "Every day has a small adventure in it, and the Cairn 18 is ready."]
+      }
+    },
+    {
+      "sheet": { "id": "stool", "name": "Perch stool", "kind": "stool", "must": 5, "lines": ["folding camp stool, aluminium frame, nylon seat", "holds up to 110 kg", "seat height 28 cm", "folds to 32 x 8 cm, weight 650 g", "opens in one movement, no tools", "legs sink in soft sand, use on firm ground", "carry bag included"] },
+      "title": "Perch folding camp stool",
+      "clean": "Perch is a folding stool for resting by the fire or waiting for fish to bite. The aluminium frame opens in one movement, without tools, and holds up to 110 kg. You sit low, at 28 cm, with your legs stretched out. Folded it measures 32 x 8 cm and goes into the bag that comes with it. Use it on firm ground, because the legs sink in soft sand.",
+      "reworded": "Standing around the campfire gets old, so bring this folding stool. It weighs 650 g and disappears into its own bag at 32 x 8 cm. One movement and the aluminium frame is open. The nylon seat is 28 cm from the ground, which is low, and it carries people of up to 110 kg. Skip it on the beach: in loose sand the legs go down.",
+      "faults": {
+        "invented": ["You sit low,", "The feet have rubber caps. You sit low,"],
+        "twisted": ["The aluminium frame opens", "The steel frame opens"],
+        "limit hidden": [" Use it on firm ground, because the legs sink in soft sand.", " Take it to the lake, the park or the garden."],
+        "vague opening": ["Perch is a folding stool for resting by the fire or waiting for fish to bite.", "Perch is a small pause you can carry."]
+      }
+    },
+    {
+      "sheet": { "id": "mug", "name": "Second Cup mug", "kind": "mug", "must": 3, "lines": ["travel mug, 350 ml", "double-wall stainless steel", "keeps drinks hot for 3 hours", "push-on lid, leaks if the mug tips over", "mug and lid are dishwasher safe", "do not put in the microwave", "fits car cup holders", "weight 210 g"] },
+      "title": "Second Cup 350 ml travel mug",
+      "clean": "Second Cup is a travel mug for the drive to work or a slow walk with the dog. It holds 350 ml and its double steel wall keeps coffee hot for 3 hours. It fits the cup holder in the car, and both mug and lid can go in the dishwasher. Keep it out of the microwave. Carry it upright, because the push-on lid leaks if the mug tips over.",
+      "reworded": "Take your coffee on the morning train in this steel travel mug. Two walls keep 350 ml hot for 3 hours. At 210 g it is light enough for a small bag, but do not lay it down in there: the lid only pushes on and will drip. Everything goes in the dishwasher, nothing goes in the microwave. It also sits well in a car cup holder.",
+      "faults": {
+        "invented": ["Keep it out of the microwave.", "The handle folds flat. Keep it out of the microwave."],
+        "twisted": ["keeps coffee hot for 3 hours", "keeps water cold for 3 hours"],
+        "limit hidden": [" Carry it upright, because the push-on lid leaks if the mug tips over.", " The lid simply pushes on."],
+        "vague opening": ["Second Cup is a travel mug for the drive to work or a slow walk with the dog.", "Because the first one is never enough, there is Second Cup."]
+      }
+    },
+    {
+      "sheet": { "id": "hammock", "name": "Swale hammock", "kind": "hammock", "must": 3, "lines": ["hammock, ripstop nylon, 270 x 140 cm", "holds up to 150 kg", "weight 520 g including its bag", "straps and hooks are not included", "needs two trees or posts 3 to 4 m apart", "machine wash cold", "dries in about 1 hour"] },
+      "title": "Swale ripstop nylon hammock",
+      "clean": "Swale is a light hammock for an afternoon nap between two trees. It is made of ripstop nylon, measures 270 x 140 cm and holds up to 150 kg. With its bag it weighs 520 g. You need two trees or posts 3 to 4 m apart. Wash it cold in the machine and it is dry in about 1 hour. Straps and hooks are not included, so order them as well.",
+      "reworded": "For lazy hours in the garden or the woods, hang up this nylon hammock. There is room for one person and a book on 270 x 140 cm, and it carries 150 kg. Look for two trees 3 to 4 m from each other. You will also need your own straps and hooks, since the package has only the hammock and its bag. It can go in the washing machine, cold.",
+      "faults": {
+        "invented": ["With its bag it weighs 520 g.", "A net keeps mosquitoes out. With its bag it weighs 520 g."],
+        "twisted": ["Wash it cold in the machine", "Wash it cold by hand, never in the machine,"],
+        "limit hidden": [" Straps and hooks are not included, so order them as well.", " Hang it up and lie down."],
+        "vague opening": ["Swale is a light hammock for an afternoon nap between two trees.", "Swale is what doing nothing should feel like."]
+      }
+    }
+  ]
+}
